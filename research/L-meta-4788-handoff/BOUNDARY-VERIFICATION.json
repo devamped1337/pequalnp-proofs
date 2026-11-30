@@ -1,0 +1,33 @@
+{
+  "reconstructed_boundary": {
+    "positives": 52,
+    "required_negatives": 236,
+    "all_maximal_independent_negatives": 704
+  },
+  "baseline": {
+    "gate_count": 64,
+    "missed_positive_pairs": [],
+    "accepted_negative_count": 0,
+    "negative_count": 704
+  },
+  "near_miss": {
+    "gate_count": 61,
+    "missed_positive_pairs": [
+      [
+        4,
+        1
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        9,
+        9
+      ]
+    ],
+    "accepted_negative_count": 0,
+    "negative_count": 236
+  },
+  "warning": "The 61-gate network is not a valid witness. This replay does not verify the upstream Lean declaration or prove a lower bound."
+}

@@ -1,0 +1,207 @@
+{
+  "scope": "Unique L-meta-4788 files from 26\u201329 November research checkpoints and later output; newest snapshot per path, superseded distinct versions retained separately.",
+  "archives": [
+    {
+      "archive": "sources-and-notes.tar.xz",
+      "files": 988,
+      "uncompressed_bytes": 25931604,
+      "bytes": 1177512,
+      "sha256": "7139b9dddf14f2195e8fa18429a2a34b37a2d19d44c24e0ec7de5170b5cfb575",
+      "parts": [
+        {
+          "path": "archives/sources-and-notes.tar.xz",
+          "bytes": 1177512,
+          "sha256": "7139b9dddf14f2195e8fa18429a2a34b37a2d19d44c24e0ec7de5170b5cfb575"
+        }
+      ]
+    },
+    {
+      "archive": "audits-and-inputs.tar.xz",
+      "files": 661,
+      "uncompressed_bytes": 233693283,
+      "bytes": 8772420,
+      "sha256": "5b2e19e8d380660a1efc500f4557871fed5d3c2d0b81eb6fd4c8b52f407617f1",
+      "parts": [
+        {
+          "path": "archives/audits-and-inputs.tar.xz.part000",
+          "bytes": 4800000,
+          "sha256": "3b888e03ba1591cb34889ba6ee5ea6a64504580e7d75b72f972bd4e308934fbd"
+        },
+        {
+          "path": "archives/audits-and-inputs.tar.xz.part001",
+          "bytes": 3972420,
+          "sha256": "4a00d4c8c8aff598f57814b87144de2e8fb4a2116d70389a7bef565e1b63decc"
+        }
+      ]
+    },
+    {
+      "archive": "sat-certificates.tar.xz",
+      "files": 30,
+      "uncompressed_bytes": 449175344,
+      "bytes": 86634136,
+      "sha256": "c22d32f40bddeef6eb1da2ad2f95ef9d21b06127700df1647cb3d055a0e23d7a",
+      "parts": [
+        {
+          "path": "archives/sat-certificates.tar.xz.part000",
+          "bytes": 4800000,
+          "sha256": "1042617f97eb873d156725d7be38990954690024783e80283f85a333d3e57c03"
+        },
+        {
+          "path": "archives/sat-certificates.tar.xz.part001",
+          "bytes": 4800000,
+          "sha256": "8ded0f1f72b594a95f39d0e62af04d36949b2ca8952573692a20a5909934b129"
+        },
+        {
+          "path": "archives/sat-certificates.tar.xz.part002",
+          "bytes": 4800000,
+          "sha256": "58e90bb12a0304936e97f8e02a093f98d74ae3be5f469d780e94badee13685f3"
+        },
+        {
+          "path": "archives/sat-certificates.tar.xz.part003",
+          "bytes": 4800000,
+          "sha256": "4cd8dcab600aba7b6911ea54ef9ea7d1d3816b10712302484492959f3cf1bd1e"
+        },
+        {
+          "path": "archives/sat-certificates.tar.xz.part004",
+          "bytes": 4800000,
+          "sha256": "8a116517b08f871c61a3409a5c810c0a8e06b798b3a0b34df420f7ae651064a9"
+        },
+        {
+          "path": "archives/sat-certificates.tar.xz.part005",
+          "bytes": 4800000,
+          "sha256": "484696d03086a5c9ed854b83374837229a361d4633dcf13029c763b5e0d66013"
+        },
+        {
+          "path": "archives/sat-certificates.tar.xz.part006",
+          "bytes": 4800000,
+          "sha256": "3deea48dacfb506f44c3375f115506750811176d71b05ec813a44593f6a0b030"
+        },
+        {
+          "path": "archives/sat-certificates.tar.xz.part007",
+          "bytes": 4800000,
+          "sha256": "26664de11239c1b87f46ed9e1f065aea1c9fdef3e55c28f600a2ad1d5512e84e"
+        },
+        {
+          "path": "archives/sat-certificates.tar.xz.part008",
+          "bytes": 4800000,
+          "sha256": "ef680598ba9a011921653cb5c9261c1a129f8ff90792a374eabd9a0cf2451060"
+        },
+        {
+          "path": "archives/sat-certificates.tar.xz.part009",
+          "bytes": 4800000,
+          "sha256": "dd04c3ff4d7797c65d985b13c6dbc2fd9f0b43e28cce3aeff57b4645556d62ab"
+        },
+        {
+          "path": "archives/sat-certificates.tar.xz.part010",
+          "bytes": 4800000,
+          "sha256": "96a6f78242c37c6606ef25524297330e5a8afeb83fc43b32c364a445fba96cc2"
+        },
+        {
+          "path": "archives/sat-certificates.tar.xz.part011",
+          "bytes": 4800000,
+          "sha256": "42fdc9f0e6adb9fbf5bc3a4807841a399a7b25e67e2e055fab19ea0cfd7beb56"
+        },
+        {
+          "path": "archives/sat-certificates.tar.xz.part012",
+          "bytes": 4800000,
+          "sha256": "380303f483e9050964fff089d311a59c1aacb467dbef02ab1dee13b58be4aa48"
+        },
+        {
+          "path": "archives/sat-certificates.tar.xz.part013",
+          "bytes": 4800000,
+          "sha256": "9cea3030add60a3726c7fcc1abb186ddefd85eb9536375b218704f8d7f80ee66"
+        },
+        {
+          "path": "archives/sat-certificates.tar.xz.part014",
+          "bytes": 4800000,
+          "sha256": "3a48542ec6865aab85c9ef5f3684393e49c0b5c87d9e1ff8fba51f0f2c374c56"
+        },
+        {
+          "path": "archives/sat-certificates.tar.xz.part015",
+          "bytes": 4800000,
+          "sha256": "7c0c05f74bec5919e6b21dbc7338deb2cac7f9dbd82bfe4f5c0800619bba309a"
+        },
+        {
+          "path": "archives/sat-certificates.tar.xz.part016",
+          "bytes": 4800000,
+          "sha256": "2f9d8a318b2053c0a1cea13fa87603ac3107f2e772f6c4469f8f4782b782f998"
+        },
+        {
+          "path": "archives/sat-certificates.tar.xz.part017",
+          "bytes": 4800000,
+          "sha256": "065e6f3e4f846ba9d183623edca490c5a2e4e66bdb18fbbca10bb82fa6a84baf"
+        },
+        {
+          "path": "archives/sat-certificates.tar.xz.part018",
+          "bytes": 234136,
+          "sha256": "def8a8f757da1d7ddeb85c9432eb12f825ee0b05c978c5d51daa9241be03b017"
+        }
+      ]
+    },
+    {
+      "archive": "solver-logs.tar.xz",
+      "files": 12737,
+      "uncompressed_bytes": 108511225,
+      "bytes": 7706140,
+      "sha256": "09c0b82a3fb184a8d53cceed304b9ccfc0ee83b64008b6046c8e01be53bb4422",
+      "parts": [
+        {
+          "path": "archives/solver-logs.tar.xz.part000",
+          "bytes": 4800000,
+          "sha256": "89fd4dbb451edccc0ec2a7e7f5f233a365fafa50ee5ab3667c122545723d4e37"
+        },
+        {
+          "path": "archives/solver-logs.tar.xz.part001",
+          "bytes": 2906140,
+          "sha256": "e5241cdfbe79a6d58c38d5b4bed19ff6fb8deb6b72f718fe51500c68b09b5642"
+        }
+      ]
+    },
+    {
+      "archive": "superseded-snapshots.tar.xz",
+      "files": 37,
+      "uncompressed_bytes": 110161606,
+      "bytes": 2298644,
+      "sha256": "9750b93cbd17a005f606640826123d66d61b7a053478dd74abcf271b5146e18b",
+      "parts": [
+        {
+          "path": "archives/superseded-snapshots.tar.xz",
+          "bytes": 2298644,
+          "sha256": "9750b93cbd17a005f606640826123d66d61b7a053478dd74abcf271b5146e18b"
+        }
+      ]
+    }
+  ],
+  "records": 14453,
+  "status_counts": {
+    "original bytes": 14434,
+    "sanitized references/host metadata": 19
+  },
+  "excluded": [
+    {
+      "file": "astra_check.ps1",
+      "reason": "not specifically L-meta-4788 research or unsupported file type"
+    },
+    {
+      "file": "lease11045_sat.py",
+      "reason": "not specifically L-meta-4788 research or unsupported file type"
+    },
+    {
+      "file": "probe5987.py",
+      "reason": "not specifically L-meta-4788 research or unsupported file type"
+    },
+    {
+      "file": "pnp-17117-lrat-check.lean",
+      "reason": "not specifically L-meta-4788 research or unsupported file type"
+    },
+    {
+      "file": "round2_care_opt.py",
+      "reason": "not specifically L-meta-4788 research or unsupported file type"
+    }
+  ],
+  "manifest": {
+    "path": "MANIFEST.jsonl.xz",
+    "sha256": "054d16c59d9cd6e4ed3db181f84e13b2e837de085c2567415826fac4103f1d85",
+    "records": 14453
+  }
+}
